@@ -1,0 +1,20 @@
+{
+  "name": "screen-size-debug",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "open:iphone13mini": "node open-iphone13-mini.js",
+    "open:ipad-mini-landscape": "node open-ipad-mini-landscape.js",
+    "open:ipad-mini-portrait": "node open-ipad-mini-portrait.js",
+    "open:macbook": "node open-macbook.js",
+    "open:all": "npm-run-all --parallel open:iphone13mini open:ipadminilandscape open:macbook"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer": "^24.16.0"
+  }
+}
